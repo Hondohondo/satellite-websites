@@ -1,0 +1,27 @@
+/*
+==========
+GLOBAL RESETS
+===========
+*/
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    /*font-size: 10px;*/
+    font-size: 62.5%;
+}
+
+body {
+    /*font-family: sans-serif;*/
+    /*font-family: Sana;*/
+    font-family: "Merriweather Sans", sans-serif;
+    font-optical-sizing: auto;
+    line-height: 1;
+    font-weight: 400;
+    /*font-weight: 300;*/
+    color: #555;
+}
